@@ -1,0 +1,19 @@
+{
+    "qubits": 2,
+    "gates": [
+        {
+            "type": "H",
+            "qubit": 0,
+            "position": 0
+        },
+        {
+            "type": "H",
+            "qubit": 1,
+            "position": 1
+        }
+    ],
+    "shots": 1000,
+    "profile": {
+        "type": "ideal"
+    }
+}

@@ -1,0 +1,8 @@
+opencv-contrib-python
+numpy
+qiskit
+qiskit-aer
+matplotlib
+scipy
+pylatexenc
+qiskit-ibm-runtime
